@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Ach so: zwei versetzt gedruckte Sprechblasen und ein gelber Punkt -->
+  <rect width="512" height="512" fill="#eceee8"/>
+  <g style="mix-blend-mode:multiply">
+    <path d="M118 128h236c33 0 58 25 58 58v110c0 33-25 58-58 58H230l-78 64 10-64h-44c-33 0-58-25-58-58V186c0-33 25-58 58-58z" fill="#0078bf" transform="translate(16 16)"/>
+    <path d="M118 128h236c33 0 58 25 58 58v110c0 33-25 58-58 58H230l-78 64 10-64h-44c-33 0-58-25-58-58V186c0-33 25-58 58-58z" fill="#ff48b0"/>
+  </g>
+  <circle cx="352" cy="240" r="40" fill="#ffe800" stroke="#1b1a1f" stroke-width="12"/>
+  <rect x="150" y="214" width="140" height="26" fill="#1b1a1f"/>
+  <rect x="150" y="262" width="96" height="26" fill="#1b1a1f"/>
+</svg>
