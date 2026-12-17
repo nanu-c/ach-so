@@ -1,0 +1,116 @@
+# Ach so
+
+> Verhaltensmuster in Beziehungen erkennen und verstehen, mit Sätzen für schwierige Gespräche. Auch aus Sicht von ADHS, Autismus und Poly-Beziehungen.
+
+Deutschsprachiges Nachschlagewerk. Kein Ersatz für Diagnose oder Therapie. Jede Seite unten enthält den vollständigen Text als HTML. Alle Inhalte in einer Datei: https://ach-so.app/llms-full.txt
+
+## Übersichten
+
+- [Gerade jetzt](https://ach-so.app/jetzt/): Für Momente, in denen es gerade schwierig ist: passende Formulierungen zur Situation, auch in großer Schrift, und der Weg zu Hilfetelefonen.
+- [Muster](https://ach-so.app/muster/): 23 Verhaltensmuster in Beziehungen, von Harmoniesucht bis Triangulation. Jeweils mit Anzeichen, Hintergrund und Sätzen für das Gespräch.
+- [Neuro-Muster](https://ach-so.app/neuro/): Was in Beziehungen mit ADHS, Autismus oder AuDHD leicht als Desinteresse, Kälte oder Absicht missverstanden wird.
+- [Kreisläufe](https://ach-so.app/kreislaeufe/): Wie ein Muster das nächste auslöst, in einer Person, zu zweit oder zu dritt, und an welchen Stellen sich der Kreis unterbrechen lässt.
+- [Netz der Muster](https://ach-so.app/netz/): Welche Muster oft gemeinsam auftreten, als Netz zum Antippen.
+- [Selbstcheck](https://ach-so.app/check/): Aussagen lesen und einschätzen, wie gut man sie von sich kennt. Am Ende stehen Muster, die passen könnten. Kein Test, keine Diagnose.
+- [Muster-Check](https://ach-so.app/muster-check/): Alltagssituationen durchgehen und sehen, welche Muster dahinterstehen. Allein oder zu zweit.
+- [Baukästen](https://ach-so.app/baukasten/): Schritt für Schritt ein schwieriges Gespräch, eine Vereinbarung oder einen Brief vorbereiten. Am Ende steht ein Text zum Ablesen, Abschicken oder Aufheben.
+- [Phasen einer Beziehung](https://ach-so.app/phasen/): Vom Kennenlernen bis zur Trennung: welche Muster sich in welcher Phase zeigen, auch aus neurodivergenter und polyamorer Sicht.
+- [Begriffe](https://ach-so.app/begriffe/): Begriffe rund um ADHS, Autismus und AuDHD sowie zu Geschlecht, queeren Beziehungen und Beziehungsformen, kurz erklärt.
+- [Rollen und Prägung](https://ach-so.app/rollen/): Wie Erwartungen an das Geschlecht Muster mitprägen: wer sich um die Stimmung kümmert, wer Ärger zeigen darf, wer an Geburtstage denkt.
+- [Methoden](https://ach-so.app/methoden/): Die Gesprächs- und Selbsthilfemethoden, auf die sich die Tipps in den Mustern stützen.
+- [Leitfaden für die Paartherapie](https://ach-so.app/fachleute/): Für Paartherapeut:innen und Paarberater:innen: woran sich die Muster in der Sitzung zeigen, welche Fragen helfen und wo neurodivergente Hintergründe die Arbeit verändern.
+
+## Muster
+
+- [Ablehnungsempfindlichkeit](https://ach-so.app/muster/ablehnungsempfindlichkeit/): Eine sehr schnelle und heftige Reaktion auf tatsächliche oder vermutete Ablehnung oder Kritik.
+- [Die Beziehung verstecken](https://ach-so.app/muster/beziehung-verstecken/): Eine oder beide Personen verbergen die Beziehung vor Familie, Arbeit oder Umfeld. Das schützt vor Ablehnung, kostet aber Nähe und belastet die Person, die versteckt wird.
+- [Aneinander vorbei (Doppeltes Empathieproblem)](https://ach-so.app/muster/doppeltes-empathieproblem/): Zwei Menschen, die unterschiedlich kommunizieren und wahrnehmen, verstehen sich immer wieder falsch, und jede Seite sieht das Problem beim anderen.
+- [Grübeln nach Begegnungen](https://ach-so.app/muster/gruebeln/): Gespräche und Begegnungen werden im Nachhinein immer wieder durchgespielt, auf der Suche nach Fehlern und Zeichen von Ablehnung.
+- [Harmoniesucht](https://ach-so.app/muster/harmoniesucht/): Jemand weicht Streit so konsequent aus, dass eigene Meinungen und Wünsche dauerhaft zu kurz kommen.
+- [Helfersyndrom](https://ach-so.app/muster/helfersyndrom/): Helfen wird zum Lebensinhalt. Der eigene Wert hängt davon ab, gebraucht zu werden, auch wenn die Hilfe gar nicht gewünscht ist.
+- [Innerer Kritiker](https://ach-so.app/muster/innerer-kritiker/): Eine harte innere Stimme kommentiert das eigene Handeln, macht Erfolge klein und Fehler groß.
+- [Konfliktvermeidung und Mauern](https://ach-so.app/muster/konfliktvermeidung/): Bei Spannungen zieht sich jemand innerlich oder äußerlich zurück, bis das Thema vom Tisch ist.
+- [Kontrollbedürfnis](https://ach-so.app/muster/kontrollbeduerfnis/): Das Bedürfnis, Abläufe, Entscheidungen oder das Verhalten anderer zu steuern, um Unsicherheit zu vermeiden.
+- [Masking (Maskieren)](https://ach-so.app/muster/masking/): Eigene Eigenarten werden dauerhaft unterdrückt und erwartetes Verhalten wird nachgeahmt, um nicht aufzufallen.
+- [Unsichtbare Arbeit (Mental Load)](https://ach-so.app/muster/mental-load/): Eine Person denkt für Haushalt, Familie und Beziehung mit: Sie plant, erinnert und organisiert. Die andere hilft, wenn sie gefragt wird. Die Planungsarbeit bleibt unsichtbar und ungleich verteilt.
+- [Nähevermeidung](https://ach-so.app/muster/naehevermeidung/): Sobald eine Beziehung enger wird, entsteht der Drang, auf Abstand zu gehen, etwa durch Rückzug, Abwertung, Ironie oder viel Arbeit.
+- [Nicht Nein sagen können](https://ach-so.app/muster/nicht-nein-sagen/): Bitten werden zugesagt, obwohl Zeit, Kraft oder Lust fehlen, weil eine Absage sich zu riskant anfühlt.
+- [Opferhaltung](https://ach-so.app/muster/opferhaltung/): Wer sich den Umständen und anderen ausgeliefert fühlt, sieht oder nutzt die eigenen Handlungsmöglichkeiten nicht mehr.
+- [Passiv-aggressive Kommunikation](https://ach-so.app/muster/passiv-aggression/): Ärger bleibt unausgesprochen und zeigt sich indirekt, etwa durch Ironie, Verzögern, Schweigen oder Sticheleien.
+- [Perfektionismus](https://ach-so.app/muster/perfektionismus/): Sehr hohe Ansprüche an sich selbst und oft auch an andere. Fehler gelten als Beweis, nicht gut genug zu sein.
+- [Recht-haben-Müssen und Eskalation](https://ach-so.app/muster/recht-haben-muessen/): Im Streit geht es mehr ums Gewinnen als darum, das Problem gemeinsam zu lösen.
+- [Sich selbst verlieren (Selbstverlust)](https://ach-so.app/muster/sich-selbst-verlieren/): Die Sicht des Gegenübers zählt mehr als die eigene, bis man nicht mehr weiß, was man selbst denkt, mag oder will.
+- [Triangulation](https://ach-so.app/muster/triangulation/): Ein Konflikt zwischen zwei Menschen wird über eine dritte Person ausgetragen, statt ihn direkt zu klären.
+- [Übermäßiges Entschuldigen](https://ach-so.app/muster/uebermaessiges-entschuldigen/): Sich ständig für Dinge zu entschuldigen oder zu rechtfertigen, die man gar nicht zu verantworten hat.
+- [Überverantwortung für die Gefühle anderer](https://ach-so.app/muster/ueberverantwortung/): Man fühlt sich dafür zuständig, dass es anderen gut geht, und erlebt ihre schlechte Laune als eigenes Versagen.
+- [Unausgesprochene Erwartungen](https://ach-so.app/muster/unausgesprochene-erwartungen/): Jemand erwartet, dass andere Wünsche erraten, die nie ausgesprochen wurden, und ist enttäuscht, wenn das nicht passiert.
+- [Verlustangst und Klammern](https://ach-so.app/muster/verlustangst/): Die ständige Sorge, verlassen zu werden, führt zu Kontrolle, Rückfragen und Festhalten. Das Gegenüber zieht sich dadurch manchmal erst recht zurück.
+
+## Neurodivergente Muster
+
+- [Hyperfokus auf eine Person](https://ach-so.app/neuro/hyperfokus-verliebtheit/): Zu Beginn einer Beziehung richtet sich die gesamte Aufmerksamkeit auf die neue Person – intensiv, begeistert, allumfassend. Irgendwann lässt die Neuheit nach, und die Aufmerksamkeit wandert.
+- [Zeitblindheit und Unpünktlichkeit](https://ach-so.app/neuro/zeitblindheit/): Zeit wird nicht gespürt, sondern muss aktiv beobachtet werden. Es gibt nur „jetzt“ und „nicht jetzt“ – Termine kommen plötzlich, Wartezeiten fühlen sich endlos an.
+- [Vergessen von Absprachen](https://ach-so.app/neuro/vergessen-von-absprachen/): Absprachen, Bitten und Details verschwinden aus dem Arbeitsgedächtnis, sobald etwas anderes die Aufmerksamkeit beansprucht – „aus den Augen, aus dem Sinn“.
+- [Emotionale Wellen](https://ach-so.app/neuro/emotionale-dysregulation/): Gefühle kommen schnell, stark und oft unvermittelt – und können ebenso schnell wieder gehen. Die Bremse zwischen Gefühl und Reaktion greift spät.
+- [Unterbrechen und Themensprünge](https://ach-so.app/neuro/impulsives-unterbrechen/): Gedanken kommen schnell und drohen zu verschwinden – also müssen sie sofort raus. Gespräche springen, Sätze werden zu Ende gedacht, bevor sie zu Ende gesagt sind.
+- [Suche nach Neuheit und Stimulation](https://ach-so.app/neuro/reizsuche/): Langeweile ist für das ADHS-Gehirn fast körperlich unangenehm. Es sucht ständig nach Neuem, Spannendem, Intensivem.
+- [Shutdown und Meltdown](https://ach-so.app/neuro/shutdown-meltdown/): Bei Überlastung „schaltet“ das System ab (Shutdown: Rückzug, Sprachverlust) oder entlädt sich (Meltdown: Weinen, Schreien, Bewegungsdrang). Beides ist nicht willentlich steuerbar.
+- [Bedürfnis nach Vorhersehbarkeit](https://ach-so.app/neuro/routinebeduerfnis/): Feste Abläufe, Pläne und Gewohnheiten geben Sicherheit und sparen Energie. Unerwartete Änderungen kosten viel Kraft – auch kleine.
+- [Wörtliches Verstehen und Direktheit](https://ach-so.app/neuro/woertlich-nehmen/): Gemeint ist, was gesagt wird – in beide Richtungen. Andeutungen, Ironie und Höflichkeitsfloskeln werden leicht übersehen; eigene Aussagen sind direkt und ehrlich.
+- [Sensorische Überlastung](https://ach-so.app/neuro/reizueberflutung/): Geräusche, Licht, Gerüche oder Berührung werden intensiver wahrgenommen und schlechter gefiltert. Was für andere Hintergrund ist, ist hier Vordergrund.
+- [Verzögertes Fühlen (Alexithymie)](https://ach-so.app/neuro/verzoegertes-fuehlen/): Gefühle sind da, aber schwer zu erkennen und zu benennen – oft erst Stunden oder Tage später. Im Moment ist da manchmal nur „irgendwas“ oder ein körperliches Unbehagen.
+- [Eigene Sprachen der Zuneigung](https://ach-so.app/neuro/autistische-liebessprachen/): Zuneigung wird anders gezeigt: durch Wissen teilen (Infodumping), gemeinsames Schweigen nebeneinander (Parallelspiel), praktische Hilfe oder das Teilen interessanter Fundstücke („Pebbling“).
+- [Zerrissen zwischen Routine und Neuheit](https://ach-so.app/neuro/routine-neuheit-zerrissenheit/): Der autistische Anteil braucht Vorhersehbarkeit, der ADHS-Anteil langweilt sich darin. Beide Bedürfnisse sind gleichzeitig echt – und widersprechen sich.
+- [Energie-Achterbahn (Boom und Crash)](https://ach-so.app/neuro/energie-achterbahn/): Phasen von Hyperfokus und scheinbar grenzenloser Energie wechseln sich mit tiefen Erschöpfungsphasen ab – oft mit Verzögerung, sodass der Zusammenhang nicht erkannt wird.
+- [Reize suchen und Reize meiden zugleich](https://ach-so.app/neuro/reizsuche-und-meidung/): Das ADHS-Gehirn braucht Stimulation, das autistische Nervensystem ist schnell überreizt. Musik hilft beim Konzentrieren – Hintergrundgespräche machen verrückt.
+- [Impulsiv reagieren, lange verarbeiten](https://ach-so.app/neuro/doppelte-verarbeitung/): Die Reaktion kommt sofort (ADHS), das Verstehen erst viel später (Autismus). Zwischen beidem liegt oft Scham über die eigene Reaktion.
+
+## Kreisläufe
+
+- [Die Masking-Burnout-Spirale](https://ach-so.app/kreislaeufe/masking-burnout-spirale/): Aus Angst vor Ablehnung passt sich jemand stark an. Das kostet Kraft, die Erschöpfung führt zu Rückzug, dieser zu Selbstvorwürfen, und um die auszugleichen, wird noch mehr maskiert.
+- [Der Ja-Schuld-Kreislauf](https://ach-so.app/kreislaeufe/ja-schuld-kreislauf/): Eine begeisterte Zusage führt zu Überlastung, dabei bleibt etwas liegen, und aus schlechtem Gewissen kommt das nächste Ja.
+- [Die Perfektionismus-Aufschiebe-Schleife](https://ach-so.app/kreislaeufe/perfektionismus-aufschiebe-schleife/): Hohe Ansprüche machen den Anfang schwer. Also wird aufgeschoben, bis der Zeitdruck groß ist, in der Hektik passieren Fehler, und die scheinen zu beweisen, dass man sich mehr anstrengen muss.
+- [Die Kränkungs-Rückversicherungs-Spirale](https://ach-so.app/kreislaeufe/kraenkungs-rueckversicherungs-spirale/): Ein uneindeutiges Signal tut weh, man denkt lange darüber nach und fragt mehrmals nach. Irgendwann reagiert das Gegenüber genervt, und das bestätigt die ursprüngliche Sorge.
+- [Der Stau-Ausbruch-Zyklus](https://ach-so.app/kreislaeufe/stau-ausbruch-zyklus/): Wochenlang wird geschwiegen, dann kommt alles auf einmal heraus. Danach folgen Scham, Entschuldigungen und der Vorsatz, beim nächsten Mal ruhig zu bleiben.
+- [Der Helfer-Crash-Zyklus](https://ach-so.app/kreislaeufe/helfer-crash-zyklus/): Krisen anderer geben Antrieb und Sinn. Die eigene Energie wird überzogen, es folgt ein Zusammenbruch, und danach fühlt man sich ausgenutzt.
+- [Die Verfolger-Shutdown-Spirale](https://ach-so.app/kreislaeufe/verfolger-shutdown-spirale/): Eine Person, oft mit ADHS, will einen Konflikt sofort klären. Die andere, oft autistisch, gerät unter Druck in einen Shutdown. Je stiller sie wird, desto mehr drängt die erste.
+- [Die Eltern-Kind-Falle](https://ach-so.app/kreislaeufe/eltern-kind-falle/): Eine Person, oft mit ADHS, vergisst Absprachen. Die andere erinnert und kontrolliert und gerät so in eine Elternrolle, während sich die erste bevormundet fühlt und noch weniger Verantwortung trägt.
+- [Der Routine-Spontaneitäts-Machtkampf](https://ach-so.app/kreislaeufe/routine-spontaneitaets-machtkampf/): Die autistische Person braucht Vorhersehbarkeit, die ADHS-Person Abwechslung. Beide regulieren sich damit, erleben aber die Strategie der anderen als Angriff.
+- [Die Übersetzungs-Spirale](https://ach-so.app/kreislaeufe/uebersetzungs-spirale/): Ein indirekt geäußerter Wunsch wird nicht erkannt. Die neurotypische Person ist gekränkt, die autistische versteht nicht warum, passt sich noch mehr an, und die Missverständnisse nehmen zu.
+- [Die doppelte Kränkungs-Eskalation](https://ach-so.app/kreislaeufe/doppelte-kraenkungs-eskalation/): Zwei ablehnungsempfindliche Menschen kränken sich mit Kleinigkeiten. Jede Reaktion löst die nächste aus, bis beide erschöpft auseinandergehen.
+- [Nach dem ersten Kind](https://ach-so.app/kreislaeufe/nach-dem-ersten-kind/): Mit dem ersten Kind übernimmt eine Person die längere Elternzeit und mit ihr nach und nach die Zuständigkeit für Familie und Haushalt. Die andere arbeitet mehr. Aus einer Übergangslösung wird eine…
+- [Unterschiedlich weit geoutet](https://ach-so.app/kreislaeufe/unterschiedlich-geoutet/): Eine Person lebt offen queer, die andere hat sich bei Familie oder Arbeit noch nicht geoutet. Die offene Person fühlt sich verleugnet, die andere bedrängt. Beide halten an ihrer Position fest, und…
+- [Die Botenschleife](https://ach-so.app/kreislaeufe/boten-schleife/): A ärgert sich über etwas, das C betrifft, und sagt es B. B gibt es abgeschwächt weiter und beruhigt beide Seiten. Weil A und C nie direkt sprechen, klärt sich nichts, und die nächste Beschwerde…
+- [Die Regel-Spirale](https://ach-so.app/kreislaeufe/regel-spirale/): A hat Angst und verlangt eine Regel für die neue Beziehung von B. B stimmt zu, obwohl es nicht passt. C ist betroffen, ohne gefragt worden zu sein, und drängt auf mehr. B hält sich nicht daran und…
+- [Stimming trifft Geräuschempfindlichkeit](https://ach-so.app/kreislaeufe/stimming-trifft-geraeuschempfindlichkeit/): Zu Hause fällt die Anpassung weg. Das Wippen, Klicken, Summen oder die Musik, mit der sich die eine Person reguliert, überreizt die andere.
+- [Doppelter Burnout](https://ach-so.app/kreislaeufe/doppelter-burnout/): Beide sind gleichzeitig erschöpft. Haushalt und Verwaltung bleiben liegen, und jede:r wartet darauf, dass die andere Person etwas tut.
+- [Gemeinsame Vermeidung](https://ach-so.app/kreislaeufe/gemeinsame-vermeidung/): Beide meiden Telefonate, Behördenpost und Arzttermine und haben Verständnis füreinander. Dadurch bleibt alles liegen, bis es eskaliert.
+- [Kettenreaktion der Überlastung](https://ach-so.app/kreislaeufe/kettenreaktion-der-ueberlastung/): Der Meltdown der einen Person ist für die andere selbst ein überwältigender Reiz. Sie kann nicht co-regulieren und kippt mit.
+- [Die Korrekturschleife](https://ach-so.app/kreislaeufe/korrekturschleife/): Zwei Menschen mit starkem Gerechtigkeitssinn und Detailgenauigkeit korrigieren sich gegenseitig, bis der eigentliche Inhalt verloren ist.
+- [Monolog-Pingpong](https://ach-so.app/kreislaeufe/monolog-pingpong/): Beide erzählen ausführlich von ihren Themen, nur hört keiner dem anderen richtig zu. Am Ende fühlt sich jede Seite ungehört.
+- [Hyperfokus-Konkurrenz](https://ach-so.app/kreislaeufe/hyperfokus-konkurrenz/): Beide sind tief in ihre Interessen vertieft. Wer gerade Aufmerksamkeit braucht, erreicht die andere Person nicht und fühlt sich unsichtbar.
+- [Rückzug zu zweit](https://ach-so.app/kreislaeufe/rueckzug-zu-zweit/): In der Beziehung ist kein Masking nötig. Gemeinsam ziehen sich beide immer weiter zurück, bis Freundeskreis und Unterstützung fehlen.
+- [„Bei dir ist es sicher genauso“](https://ach-so.app/kreislaeufe/gleiche-diagnose-annahme/): Weil beide dieselbe Diagnose haben, unterstellt jede:r der anderen dieselben Bedürfnisse – und übersieht echte Unterschiede.
+- [Wessen Bedürfnis zählt mehr?](https://ach-so.app/kreislaeufe/beduerfnis-konkurrenz/): Zwei echte Bedürfnisse kollidieren. Statt einen Ausgleich zu suchen, wird verglichen, wer es schwerer hat.
+- [Unterschiedliche Berührungsbedürfnisse](https://ach-so.app/kreislaeufe/unterschiedliche-beruehrungsbeduerfnisse/): Eine Person sucht viel Berührung, die andere ist berührungsempfindlich. Jedes Ausweichen wirkt wie Ablehnung, und Zärtlichkeit wird zum Streitthema.
+- [Interessenwechsel als Verlust](https://ach-so.app/kreislaeufe/interessenwechsel-als-verlust/): Das gemeinsame Hobby war für die autistische Person ein Spezialinteresse, für die ADHS-Person eine Phase. Als diese endet, fühlt sich die andere Person verlassen.
+- [Unbeabsichtigtes Verschwinden](https://ach-so.app/kreislaeufe/unbeabsichtigtes-verschwinden/): Bei der einen ist der Kontakt aus dem Blick geraten, der anderen fehlt die Kraft. Keine meldet sich, jede fühlt sich vergessen, und die Freundschaft schläft ein.
+- [Wenn Eltern und Kinder neurodivergent sind](https://ach-so.app/kreislaeufe/neurodivergente-familie/): Die Meltdowns der Kinder treffen auf erschöpfte Eltern, die selbst reizempfindlich sind. Für alle reicht die Kraft nicht.
+
+## Baukästen
+
+- [Bitte oder Absage vertreten (DEAR MAN)](https://ach-so.app/baukasten/dear-man/): Sieben Schritte aus der Dialektisch-Behavioralen Therapie, um ein Anliegen klar und ruhig vorzubringen.
+- [Eine Absage formulieren](https://ach-so.app/baukasten/absage/): Für Bitten, die man ablehnen möchte, ohne lange Rechtfertigung.
+- [Ein Anliegen ohne Vorwurf ansprechen](https://ach-so.app/baukasten/gfk/): Vier Schritte nach der Gewaltfreien Kommunikation von Marshall Rosenberg: Beobachtung, Gefühl, Bedürfnis, Bitte.
+- [Nach einem Streit wieder aufeinander zugehen](https://ach-so.app/baukasten/reparatur/): Eine Entschuldigung, die Verantwortung übernimmt, ohne sich klein zu machen.
+- [Eine Pausenregel für Streit vereinbaren](https://ach-so.app/baukasten/pausenregel/): Damit eine Pause im Streit kein Abbruch ist, sondern zu einem festen Zeitpunkt weitergeht.
+- [Krisenplan bei Überlastung](https://ach-so.app/baukasten/krisenplan/): Für Meltdowns, Shutdowns oder starke Überreizung: was hilft, was nicht, und was andere tun dürfen.
+- [So funktioniere ich](https://ach-so.app/baukasten/profil/): Eine kurze Beschreibung der eigenen Bedürfnisse, die man nahestehenden Menschen zeigen kann.
+- [Einen Wunsch aussprechen](https://ach-so.app/baukasten/wunsch/): Für Wünsche, die bisher nur angedeutet wurden.
+- [Aus der Mitte heraustreten](https://ach-so.app/baukasten/mitte/): Für alle, die zwischen zwei Menschen vermitteln, Nachrichten überbringen oder Partei ergreifen sollen.
+- [Abschiedsbrief, der nicht abgeschickt wird](https://ach-so.app/baukasten/abschiedsbrief/): Hilft nach einer Trennung, die Geschichte für sich abzuschließen.
+- [Kritik so geben, dass sie ankommt](https://ach-so.app/baukasten/feedback/): Für ehrliche Rückmeldungen an Menschen, die empfindlich auf Kritik reagieren, und für alle, die gern sehr direkt sind.
+
+## Optional
+
+- [Alle Inhalte als Markdown](https://ach-so.app/llms-full.txt)

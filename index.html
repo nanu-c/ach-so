@@ -17,6 +17,7 @@
     <meta property="og:image:alt" content="Schriftzug „Ach so“ neben einer pinken Sprechblase" />
     <meta property="og:locale" content="de_DE" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" type="text/markdown" href="https://ach-so.app/llms-full.txt" title="Alle Inhalte als Text" />
     <meta name="referrer" content="no-referrer" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
     <!-- iOS nutzt keine Manifest-Icons und braucht eigene Angaben für den Start vom Homebildschirm -->
@@ -31,5 +32,23 @@
   <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
   <body>
     <div id="app"></div>
+    <!-- Für Programme ohne JavaScript (Suchmaschinen, KI-Assistenten): dieselben Inhalte als einfache Seiten. -->
+    <noscript>
+      <h1>Ach so</h1>
+      <p>Verhaltensmuster in Beziehungen erkennen und verstehen, mit Sätzen für schwierige Gespräche. Auch aus Sicht von ADHS, Autismus und Poly-Beziehungen.</p>
+      <p>Die App braucht JavaScript. Alle Inhalte gibt es auch als einfache Seiten:</p>
+      <ul>
+        <li><a href="https://ach-so.app/muster/">Muster</a></li>
+        <li><a href="https://ach-so.app/neuro/">Neuro-Muster</a></li>
+        <li><a href="https://ach-so.app/kreislaeufe/">Kreisläufe</a></li>
+        <li><a href="https://ach-so.app/phasen/">Phasen einer Beziehung</a></li>
+        <li><a href="https://ach-so.app/baukasten/">Baukästen</a></li>
+        <li><a href="https://ach-so.app/rollen/">Rollen und Prägung</a></li>
+        <li><a href="https://ach-so.app/begriffe/">Begriffe</a></li>
+        <li><a href="https://ach-so.app/methoden/">Methoden</a></li>
+        <li><a href="https://ach-so.app/fachleute/">Leitfaden für die Paartherapie</a></li>
+        <li><a href="https://ach-so.app/llms.txt">Verzeichnis aller Seiten</a> · <a href="https://ach-so.app/llms-full.txt">Alle Inhalte in einer Datei</a></li>
+      </ul>
+    </noscript>
   </body>
 </html>
